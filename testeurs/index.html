@@ -78,7 +78,7 @@ footer{max-width:640px;margin:0 auto;padding:0 16px 30px;font-size:17px;color:#3
 </div></nav>
 <main>
 
-<section id="etape-1">
+<section id="sec-1">
 <div class="need"><b>Avant de commencer, il vous faut :</b>
 <ul><li>un téléphone <b>Android</b> (pas un iPhone);</li><li>votre <b>compte Google</b>, le même que dans l'application Play Store;</li><li>être au <b>Canada</b>.</li></ul></div>
 <h2><b>1</b>Rejoindre le groupe des testeurs</h2>
@@ -111,7 +111,7 @@ footer{max-width:640px;margin:0 auto;padding:0 16px 30px;font-size:17px;color:#3
 <div class="nx"><button class="go" data-go="2">Étape suivante</button></div>
 </section>
 
-<section id="etape-2">
+<section id="sec-2">
 <h2><b>2</b>Devenir testeur</h2>
 <p>Avec le <b>même compte Google</b>, touchez ce bouton :</p>
 <a class="big" href="https://play.google.com/apps/testing/com.poingsdunord.pdnboxe">Ouvrir la page des testeurs</a>
@@ -136,7 +136,7 @@ footer{max-width:640px;margin:0 auto;padding:0 16px 30px;font-size:17px;color:#3
 <div class="nx"><button data-go="1">Retour</button><button class="go" data-go="3">Étape suivante</button></div>
 </section>
 
-<section id="etape-3">
+<section id="sec-3">
 <h2><b>3</b>Installer le jeu</h2>
 <p>Google Play s'ouvre sur PDN Boxe. Touchez le bouton vert <b>Installer</b>.</p>
 <div class="phone" aria-label="Dessin de la page du jeu dans Google Play">
@@ -150,7 +150,7 @@ footer{max-width:640px;margin:0 auto;padding:0 16px 30px;font-size:17px;color:#3
 <div class="nx"><button data-go="2">Retour</button><button class="go" data-go="4">Étape suivante</button></div>
 </section>
 
-<section id="etape-4">
+<section id="sec-4">
 <h2><b>4</b>Garder le jeu 14 jours</h2>
 <p>Google demande que les testeurs gardent le jeu <b>au moins 14 jours</b>.</p>
 <div class="days" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span></div>
@@ -174,7 +174,7 @@ const fromHash=()=>parseInt((location.hash.match(/etape-(\d)/)||[])[1]||'1',10);
 btns.forEach(b=>b.addEventListener('click',()=>show(+b.dataset.s,true)));
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(+b.dataset.go,true)));
 addEventListener('hashchange',()=>show(fromHash(),true));
-show(fromHash(),false);
+show(fromHash(),true);
 }
 </script>
 </body>
